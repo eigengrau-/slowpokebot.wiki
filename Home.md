@@ -8,6 +8,7 @@
 1. The database entry for this guildie now looks like:
 
 `Family Name|Discord User ID   |Node War Participation|Guild Mission Participation|RSVP Status|Characters`
+
 `Voytek     |144359371999019008|NULL                  |NULL                       |NULL       |["Woitke"]`
 
 * Guildies with display names that do not have family first simply have to enter the command: !linknames family_name which links their discord user id to the family name they entered with the command.
