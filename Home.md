@@ -7,8 +7,8 @@
 1. Database query for an entry with the family name from last step. If exists: entry is updated with the guildie's Discord User ID. If an entry cannot be found, the family name is written to lostmembers.txt (temp)
 1. The database entry for this guildie now looks like:
 
-    Family Name|Discord User ID   |Node War Participation|Guild Mission Participation|RSVP Status|Characters
-    Voytek     |144359371999019008|NULL                  |NULL                       |NULL       |["Woitke"]
+`Family Name|Discord User ID   |Node War Participation|Guild Mission Participation|RSVP Status|Characters`
+`Voytek     |144359371999019008|NULL                  |NULL                       |NULL       |["Woitke"]`
 
 * Guildies with display names that do not have family first simply have to enter the command: !linknames family_name which links their discord user id to the family name they entered with the command.
 * Members are removed from the database when: A) Their @Guildie role is removed or B) Their website profile is deactivated/deleted.
